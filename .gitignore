@@ -1,0 +1,21 @@
+# Eclipse
+.metadata/
+**/.metadata/
+**/.settings/
+**/.classpath
+**/.project
+
+# Maven
+**/target/
+
+# IDE
+.idea/
+.vscode/
+
+# Environment
+.env
+**/.env
+
+# Logs and compiled files
+*.log
+*.class
